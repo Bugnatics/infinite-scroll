@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @category    Bugnatics
+ * @package     Bugnatics_InfiniteScroll
+ * @copyright   Copyright (c) 2026 Bugnatics
+ * @author      tech@bugnatics.com
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="before.body.end">
+            <block class="Bugnatics\InfiniteScroll\Block\Scroll" name="bugnatics.infinite_scroll" template="Bugnatics_InfiniteScroll::scroll.phtml" ifconfig="scroll/general/enabled"/>
+        </referenceContainer>
+    </body>
+</page>
